@@ -1,0 +1,18 @@
+# Web Framework
+Flask==2.3.3
+Werkzeug==2.3.7
+
+# File Processing
+python-docx==0.8.11
+pdfplumber==0.9.0
+
+# NLP & ML
+scikit-learn==1.5.2
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+
+# Optional: Pre-trained NLP models (uncomment if needed)
+# spacy==3.6.1
+# sentence-transformers==2.2.2
